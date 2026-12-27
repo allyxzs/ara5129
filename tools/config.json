@@ -1,0 +1,33 @@
+{
+ "n": 5129,
+ "name": "Level Design Curator",
+ "function": "level design curator with annotated selection, criteria, personal rankings and local recommendations",
+ "palette": "#ffb86c",
+ "layout": "arcade",
+ "port": 51290,
+ "defaults": [
+  40.0,
+  10.0,
+  2.0,
+  6.0
+ ],
+ "result": [
+  30.0,
+  5.0,
+  22.0,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (levels)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 100 h84 M30 100 V74 h22 v26 M52 74 V50 h24 v50 M76 50 V30 h18\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"6\" stroke-linejoin=\"round\"/><path d=\"M94 30 v-14 M94 16 l14 6-14 6\" fill=\"none\" stroke=\"#ffb86c\" stroke-width=\"5\" stroke-linejoin=\"round\"/></svg>"
+}
